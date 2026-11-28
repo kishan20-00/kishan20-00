@@ -1,4 +1,4 @@
-## Hi, I'm Rajendra Kishan
+## Hi, I'm Kishan Rajendra
 
 MTS @ ai&, based in Japan. I build software that puts large language models to work for real people.
 
